@@ -1,3 +1,6 @@
 1, Rice
 2, fired eggs
 3, Banana pizza(ቂጣ)
+1, Chainsam Man reze arc 
+2, Transformers Trilogy
+3, Cafe Society
